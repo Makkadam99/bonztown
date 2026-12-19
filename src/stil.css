@@ -1,0 +1,415 @@
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --tx: #16181d;
+  --mu: #636873;
+  --ac: #1557d6;
+  --on: #ffffff;
+  --ln: #e3e5ea;
+  --sf: #f4f5f7;
+  --sg: #e9ebef;
+  --so: #ffffff;
+  --ab: #eaf0fd;
+  --bd: #8a909c;
+  --b2: #9db9f2;
+  --nt: #5b6270;
+  --ch: #848b98;
+  --ts: #16181d;
+  --tt: #ffffff;
+  --ta: #a9c4ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0f1115;
+    --tx: #f2f3f6;
+    --mu: #a3a9b5;
+    --ac: #85acff;
+    --on: #0b1636;
+    --ln: #2c313b;
+    --sf: #181b21;
+    --sg: #22262e;
+    --so: #3a404c;
+    --ab: #1a2745;
+    --bd: #868d9b;
+    --b2: #4767ad;
+    --nt: #b9bfca;
+    --ch: #868d9b;
+    --ts: #e9ecf2;
+    --tt: #16181d;
+    --ta: #1557d6;
+  }
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  color: var(--tx);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23868D9B' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M1.500 1.500L6 6l4.500-4.500'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 12px center !important;
+  padding-right: 30px !important;
+  text-overflow: ellipsis;
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--mu);
+  opacity: 1;
+}
+input[type='date'] {
+  min-width: 0;
+  text-align: left;
+}
+input[type='date']::-webkit-date-and-time-value {
+  text-align: left;
+}
+:focus-visible,
+.datei:focus-within {
+  outline: 2px solid var(--ac);
+  outline-offset: 2px;
+}
+.app {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0 auto;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+.scr {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.scr::-webkit-scrollbar {
+  display: none;
+}
+.t {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: clip;
+}
+@media (min-width: 600px) {
+  .app {
+    border-left: 1px solid var(--ln);
+    border-right: 1px solid var(--ln);
+  }
+}
+/* Computeransicht */
+.desk button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 16px;
+  text-align: left;
+}
+.desk .innen {
+  max-width: 1480px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 32px;
+}
+.desk main.innen {
+  padding: 28px 32px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.desk .zeile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.desk header {
+  border-bottom: 1px solid var(--ln);
+}
+.desk header .zeile {
+  min-height: 64px;
+}
+.desk header .unter {
+  border-top: 1px solid var(--ln);
+}
+.desk nav {
+  display: flex;
+  gap: 28px;
+}
+.desk nav button {
+  min-height: 44px;
+}
+.desk h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: -0.6px;
+  line-height: 1.15;
+}
+.desk h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+.segs {
+  height: 48px;
+  box-sizing: border-box;
+  padding: 2px;
+  border-radius: 11px;
+  background: var(--sg);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.desk .seg {
+  border-radius: 9px;
+  text-align: center;
+}
+.desk .pfeil {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--ln);
+  border-radius: 10px;
+  color: var(--ac);
+  font-size: 24px;
+  text-align: center;
+}
+.desk .leise {
+  font-size: 15px;
+  color: var(--mu);
+}
+.desk .link {
+  min-height: 44px;
+  color: var(--ac);
+}
+.fehler {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--ab);
+  font-weight: 600;
+}
+.kpis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 56px;
+  align-items: flex-end;
+}
+.kpis div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.kpis span {
+  font-size: 15px;
+  color: var(--mu);
+}
+.kpis b {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  white-space: nowrap;
+}
+.kpis .gross {
+  font-size: 44px;
+  line-height: 1.1;
+  letter-spacing: -1.4px;
+}
+.zwei {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 56px;
+}
+.legende {
+  display: flex;
+  gap: 16px;
+  padding-top: 10px;
+  font-size: 13px;
+  color: var(--mu);
+}
+.legende span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.legende i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+.balken {
+  height: 236px;
+  margin-top: 8px;
+  display: flex;
+  align-items: flex-end;
+}
+.desk .balken button {
+  flex: 1;
+  min-width: 0;
+  height: 236px;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+.saeulen {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  border-bottom: 1px solid var(--bd);
+}
+.saeulen > * {
+  width: 24%;
+  max-width: 20px;
+}
+.saeulen > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.saeulen i {
+  display: block;
+  border-radius: 4px 4px 0 0;
+}
+.desk table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: 13px;
+}
+.desk th,
+.desk td {
+  padding: 0;
+  height: 38px;
+  border-bottom: 1px solid var(--ln);
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 400;
+}
+.desk td b {
+  font-weight: 600;
+}
+.desk thead th {
+  height: 30px;
+  color: var(--mu);
+  border-color: var(--bd);
+}
+.desk tr > :first-child {
+  text-align: left;
+}
+.jahre {
+  margin-top: 12px;
+}
+.desk .jahre {
+  font-size: 15px;
+}
+.desk .jahre tbody :is(th, td) {
+  height: 44px;
+}
+.desk .jahre th button {
+  width: 100%;
+  height: 44px;
+  font-size: 15px;
+  color: var(--ac);
+}
+.jahre .an > * {
+  background: var(--ab);
+}
+.rollen {
+  overflow-x: auto;
+}
+.alles {
+  min-width: 1340px;
+}
+.alles tbody th {
+  font-size: 14px;
+}
+.desk .alles th button {
+  width: 100%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.alles th button span {
+  color: var(--mu);
+  font-size: 18px;
+  width: 8px;
+}
+.alles .mitte {
+  font-weight: 500;
+}
+.alles .summe > * {
+  background: var(--sf);
+  font-weight: 600;
+}
+.alles .ergebnis > * {
+  background: var(--ab);
+  font-weight: 600;
+}
+.alles .summe th,
+.alles .ergebnis th {
+  padding-left: 6px;
+}
+.alles .kind th {
+  padding-left: 18px;
+  color: var(--mu);
+}
+.alles .kind td {
+  width: 84px;
+}
+.alles input {
+  width: 78px;
+  height: 32px;
+  box-sizing: border-box;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  text-align: right;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.alles input:hover {
+  border-color: var(--bd);
+}
+.alles input:focus {
+  outline: 2px solid var(--ac);
+  outline-offset: -1px;
+  background: var(--bg);
+}

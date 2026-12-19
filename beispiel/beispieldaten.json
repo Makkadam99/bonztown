@@ -1,0 +1,5754 @@
+{
+ "app": "Haushalts-App",
+ "version": 1,
+ "exportiert": "2026-12-19",
+ "monate": {
+  "privat": {
+   "2022-01": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 17.55
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 21.87,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.82,
+     "Entertainment": 19.99,
+     "Aktivitäten": 31.47
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 72.24,
+     "Geschenke": 23.23,
+     "Hobbys": 44.89
+    }
+   },
+   "2022-02": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 13.08
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 23.35,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 69.17,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.78
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 65.38,
+     "Geschenke": 29.8,
+     "Hobbys": 44.05
+    }
+   },
+   "2022-03": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 13.76
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 21.26,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 65.45,
+     "Entertainment": 19.99,
+     "Aktivitäten": 34.44
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 128.14
+    },
+    "Shopping": {
+     "Bekleidung": 70.56,
+     "Geschenke": 32.28,
+     "Hobbys": 32.87
+    }
+   },
+   "2022-04": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 13.45
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.24,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 63.1,
+     "Entertainment": 19.99,
+     "Aktivitäten": 35.88
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 66.57,
+     "Geschenke": 24.78,
+     "Hobbys": 37.11
+    }
+   },
+   "2022-05": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 14.13
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 26.04,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 52.45,
+     "Entertainment": 19.99,
+     "Aktivitäten": 30.2
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 61.84,
+     "Geschenke": 30.15,
+     "Hobbys": 33.14
+    }
+   },
+   "2022-06": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 14.39
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 21.2,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 62.54,
+     "Entertainment": 19.99,
+     "Aktivitäten": 39.6
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 74.21,
+     "Geschenke": 24.97,
+     "Hobbys": 40.92
+    }
+   },
+   "2022-07": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 16.13
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 21.11,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 57.07,
+     "Entertainment": 19.99,
+     "Aktivitäten": 29.49
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 76.19,
+     "Geschenke": 32.54,
+     "Hobbys": 36.95
+    }
+   },
+   "2022-08": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 16.05
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 22.01,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 73.16,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.09
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 78.17,
+     "Geschenke": 32.2,
+     "Hobbys": 32.6
+    }
+   },
+   "2022-09": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 14.4
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 21.22,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 65.46,
+     "Entertainment": 19.99,
+     "Aktivitäten": 39.35
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 76.64,
+     "Geschenke": 26.7,
+     "Hobbys": 37.92
+    }
+   },
+   "2022-10": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 16.96
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.34,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 70.62,
+     "Entertainment": 19.99,
+     "Aktivitäten": 36.46
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 102.34
+    },
+    "Shopping": {
+     "Bekleidung": 72.13,
+     "Geschenke": 31.68,
+     "Hobbys": 46.77
+    }
+   },
+   "2022-11": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 13.65
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.25,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 51.42,
+     "Entertainment": 19.99,
+     "Aktivitäten": 29.97
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 58.9,
+     "Geschenke": 63.37,
+     "Hobbys": 39.93
+    }
+   },
+   "2022-12": {
+    "Einkommen": {
+     "Nettogehalt": 2820.8,
+     "Kapitalerträge": 15.59
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 58.8,
+     "Auslandskrankenversicherung": 1.65
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 100,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 17.2,
+     "Fitnessstudio / Mitgliedschaften": 30,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1450
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.26,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 61.78,
+     "Entertainment": 19.99,
+     "Aktivitäten": 33.53
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 62.59,
+     "Geschenke": 91.05,
+     "Hobbys": 40.88
+    }
+   },
+   "2023-01": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 14.53
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 27.44,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 64.63,
+     "Entertainment": 19.99,
+     "Aktivitäten": 33.06
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 65.54,
+     "Geschenke": 24.67,
+     "Hobbys": 42.06
+    }
+   },
+   "2023-02": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 19.96
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.69,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 54.77,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.58
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 72.14,
+     "Geschenke": 31.19,
+     "Hobbys": 35.77
+    }
+   },
+   "2023-03": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 16.45
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.5,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 70.21,
+     "Entertainment": 19.99,
+     "Aktivitäten": 30.34
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 134.1
+    },
+    "Shopping": {
+     "Bekleidung": 62.9,
+     "Geschenke": 29.66,
+     "Hobbys": 35.24
+    }
+   },
+   "2023-04": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 13.83
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.07,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 59.26,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.93
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 72.85,
+     "Geschenke": 27.91,
+     "Hobbys": 49.2
+    }
+   },
+   "2023-05": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 13.95
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.2,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.95,
+     "Entertainment": 19.99,
+     "Aktivitäten": 31.69
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 77.36,
+     "Geschenke": 26.67,
+     "Hobbys": 34.28
+    }
+   },
+   "2023-06": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 18.82
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 26.01,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 62.5,
+     "Entertainment": 19.99,
+     "Aktivitäten": 39.28
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 76.43,
+     "Geschenke": 31.32,
+     "Hobbys": 43.9
+    }
+   },
+   "2023-07": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 18.92
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 23.66,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 71.45,
+     "Entertainment": 19.99,
+     "Aktivitäten": 32.04
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 79.67,
+     "Geschenke": 28.27,
+     "Hobbys": 33.47
+    }
+   },
+   "2023-08": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 14.06
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.22,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 53.59,
+     "Entertainment": 19.99,
+     "Aktivitäten": 30.1
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 83.03,
+     "Geschenke": 25.35,
+     "Hobbys": 40.69
+    }
+   },
+   "2023-09": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 14.53
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.71,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 62.54,
+     "Entertainment": 19.99,
+     "Aktivitäten": 36.02
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 58.19,
+     "Geschenke": 32.82,
+     "Hobbys": 45.29
+    }
+   },
+   "2023-10": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 18.26
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.86,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 62.81,
+     "Entertainment": 19.99,
+     "Aktivitäten": 42.48
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 107.1
+    },
+    "Shopping": {
+     "Bekleidung": 80.25,
+     "Geschenke": 28.76,
+     "Hobbys": 47.89
+    }
+   },
+   "2023-11": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 14.66
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.29,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 77.07,
+     "Entertainment": 19.99,
+     "Aktivitäten": 32.34
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 59.38,
+     "Geschenke": 66.56,
+     "Hobbys": 48.31
+    }
+   },
+   "2023-12": {
+    "Einkommen": {
+     "Nettogehalt": 2952,
+     "Kapitalerträge": 14.43
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 61.55,
+     "Auslandskrankenversicherung": 1.7
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 150,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18,
+     "Fitnessstudio / Mitgliedschaften": 31.4,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1500
+    },
+    "Lebenshaltung": {
+     "Drogerie": 22.03,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 61.27,
+     "Entertainment": 19.99,
+     "Aktivitäten": 44.13
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 63.87,
+     "Geschenke": 116.57,
+     "Hobbys": 40.27
+    }
+   },
+   "2024-01": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 15.31
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.54,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 56.81,
+     "Entertainment": 19.99,
+     "Aktivitäten": 32.81
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 75.34,
+     "Geschenke": 30.42,
+     "Hobbys": 35.6
+    }
+   },
+   "2024-02": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 15.31
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.83,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 79.02,
+     "Entertainment": 19.99,
+     "Aktivitäten": 38.07
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 78.87,
+     "Geschenke": 28.77,
+     "Hobbys": 49.08
+    }
+   },
+   "2024-03": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 16.46
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.4,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 55.59,
+     "Entertainment": 19.99,
+     "Aktivitäten": 33.5
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 140.06
+    },
+    "Shopping": {
+     "Bekleidung": 63.91,
+     "Geschenke": 36.15,
+     "Hobbys": 45.17
+    }
+   },
+   "2024-04": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 17.81
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 27.19,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.43,
+     "Entertainment": 19.99,
+     "Aktivitäten": 36.14
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 67.44,
+     "Geschenke": 34.02,
+     "Hobbys": 49.04
+    }
+   },
+   "2024-05": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 18.44
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 32.19,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 65.71,
+     "Entertainment": 19.99,
+     "Aktivitäten": 34.33
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 63.96,
+     "Geschenke": 33.86,
+     "Hobbys": 51.21
+    }
+   },
+   "2024-06": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 19.28
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.29,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 58.64,
+     "Entertainment": 19.99,
+     "Aktivitäten": 40.94
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 67.48,
+     "Geschenke": 33.72,
+     "Hobbys": 42.3
+    }
+   },
+   "2024-07": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 15.67
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.39,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 59.05,
+     "Entertainment": 19.99,
+     "Aktivitäten": 41.83
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 74.84,
+     "Geschenke": 34.59,
+     "Hobbys": 47
+    }
+   },
+   "2024-08": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 18.7
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.99,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 73.74,
+     "Entertainment": 19.99,
+     "Aktivitäten": 42.32
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 81.87,
+     "Geschenke": 29,
+     "Hobbys": 35.03
+    }
+   },
+   "2024-09": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 16.65
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 27.38,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 71.97,
+     "Entertainment": 19.99,
+     "Aktivitäten": 40.49
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 81.9,
+     "Geschenke": 26.85,
+     "Hobbys": 44.62
+    }
+   },
+   "2024-10": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 15.17
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 28.23,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 70.74,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.49
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 111.86
+    },
+    "Shopping": {
+     "Bekleidung": 72.67,
+     "Geschenke": 33.23,
+     "Hobbys": 49.92
+    }
+   },
+   "2024-11": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 17.61
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.84,
+     "Bargeld": 60
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 54.44,
+     "Entertainment": 19.99,
+     "Aktivitäten": 41.37
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 65.33,
+     "Geschenke": 65,
+     "Hobbys": 36.12
+    }
+   },
+   "2024-12": {
+    "Einkommen": {
+     "Nettogehalt": 3083.2,
+     "Kapitalerträge": 16.66
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 64.3,
+     "Auslandskrankenversicherung": 1.8
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 200,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 18.8,
+     "Fitnessstudio / Mitgliedschaften": 32.8,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1550
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.18,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 70.28,
+     "Entertainment": 19.99,
+     "Aktivitäten": 40.42
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 83.67,
+     "Geschenke": 138.13,
+     "Hobbys": 47.41
+    }
+   },
+   "2025-01": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 17.63
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.15,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 72.12,
+     "Entertainment": 19.99,
+     "Aktivitäten": 36.08
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 90.62,
+     "Geschenke": 29.18,
+     "Hobbys": 42.72
+    }
+   },
+   "2025-02": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 16.76
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.94,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 68.8,
+     "Entertainment": 19.99,
+     "Aktivitäten": 35.44
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 62.61,
+     "Geschenke": 37.66,
+     "Hobbys": 44.56
+    }
+   },
+   "2025-03": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 20.74
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.15,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 77.66,
+     "Entertainment": 19.99,
+     "Aktivitäten": 40.58
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 144.53
+    },
+    "Shopping": {
+     "Bekleidung": 83.47,
+     "Geschenke": 27.41,
+     "Hobbys": 38.43
+    }
+   },
+   "2025-04": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 18.8
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.05,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 55.96,
+     "Entertainment": 19.99,
+     "Aktivitäten": 42.31
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 69.92,
+     "Geschenke": 32.24,
+     "Hobbys": 52.02
+    }
+   },
+   "2025-05": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 18.12
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 25.86,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 57.21,
+     "Entertainment": 19.99,
+     "Aktivitäten": 43.28
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 67.71,
+     "Geschenke": 34.49,
+     "Hobbys": 41.34
+    }
+   },
+   "2025-06": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 20.43
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.44,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.13,
+     "Entertainment": 19.99,
+     "Aktivitäten": 46.52
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 83.48,
+     "Geschenke": 33.05,
+     "Hobbys": 47.73
+    }
+   },
+   "2025-07": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 15.35
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 33.36,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 65.03,
+     "Entertainment": 19.99,
+     "Aktivitäten": 45.88
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 77.69,
+     "Geschenke": 27.22,
+     "Hobbys": 48.62
+    }
+   },
+   "2025-08": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 17.02
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.57,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 80.13,
+     "Entertainment": 19.99,
+     "Aktivitäten": 47.6
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 89.47,
+     "Geschenke": 37.05,
+     "Hobbys": 43.84
+    }
+   },
+   "2025-09": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 19.79
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 24.74,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 58.01,
+     "Entertainment": 19.99,
+     "Aktivitäten": 37.02
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 64.92,
+     "Geschenke": 36.46,
+     "Hobbys": 45.1
+    }
+   },
+   "2025-10": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 15.1
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.91,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 68.09,
+     "Entertainment": 19.99,
+     "Aktivitäten": 43.67
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 115.43
+    },
+    "Shopping": {
+     "Bekleidung": 76.88,
+     "Geschenke": 35.76,
+     "Hobbys": 44.5
+    }
+   },
+   "2025-11": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 17.04
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 23.52,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 61.41,
+     "Entertainment": 19.99,
+     "Aktivitäten": 47.02
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 64.92,
+     "Geschenke": 61.87,
+     "Hobbys": 39.22
+    }
+   },
+   "2025-12": {
+    "Einkommen": {
+     "Nettogehalt": 3181.6,
+     "Kapitalerträge": 18.03
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 66.35,
+     "Auslandskrankenversicherung": 1.85
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 250,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.4,
+     "Fitnessstudio / Mitgliedschaften": 33.85,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1600
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.84,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 66.84,
+     "Entertainment": 19.99,
+     "Aktivitäten": 35.51
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 83.19,
+     "Geschenke": 137.49,
+     "Hobbys": 41.81
+    }
+   },
+   "2026-01": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 17.06
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 26.76,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 70.36,
+     "Entertainment": 19.99,
+     "Aktivitäten": 47.66
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 73.89,
+     "Geschenke": 38.49,
+     "Hobbys": 43.23
+    }
+   },
+   "2026-02": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 16.17
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 23.59,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 64.32,
+     "Entertainment": 19.99,
+     "Aktivitäten": 39.09
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 82.08,
+     "Geschenke": 31.77,
+     "Hobbys": 45.19
+    }
+   },
+   "2026-03": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 20.89
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30.72,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 73.59,
+     "Entertainment": 19.99,
+     "Aktivitäten": 38.48
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 149
+    },
+    "Shopping": {
+     "Bekleidung": 76,
+     "Geschenke": 32.4,
+     "Hobbys": 53.87
+    }
+   },
+   "2026-04": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 21.61
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 27.29,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 83.45,
+     "Entertainment": 19.99,
+     "Aktivitäten": 33.35
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 65.98,
+     "Geschenke": 37.04,
+     "Hobbys": 41.89
+    }
+   },
+   "2026-05": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 21.62
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 34.34,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.27,
+     "Entertainment": 19.99,
+     "Aktivitäten": 39.96
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 71.13,
+     "Geschenke": 29.21,
+     "Hobbys": 50.37
+    }
+   },
+   "2026-06": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 16.23
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 29.52,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 83.02,
+     "Entertainment": 19.99,
+     "Aktivitäten": 40.57
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 73.26,
+     "Geschenke": 32.27,
+     "Hobbys": 43.76
+    }
+   },
+   "2026-07": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 19.78
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 28.53,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 64.57,
+     "Entertainment": 19.99,
+     "Aktivitäten": 47.17
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 65.95,
+     "Geschenke": 32.9,
+     "Hobbys": 37.72
+    }
+   },
+   "2026-08": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 17.84
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 33.46,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 75.69,
+     "Entertainment": 19.99,
+     "Aktivitäten": 38.47
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 64.43,
+     "Geschenke": 37.53,
+     "Hobbys": 42.45
+    }
+   },
+   "2026-09": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 15.12
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.59,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 74.01,
+     "Entertainment": 19.99,
+     "Aktivitäten": 43.93
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 87.13,
+     "Geschenke": 29.41,
+     "Hobbys": 41.61
+    }
+   },
+   "2026-10": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 16.52
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 30,
+     "Bargeld": 70
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 72.67,
+     "Entertainment": 19.99,
+     "Aktivitäten": 45.9
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 119
+    },
+    "Shopping": {
+     "Bekleidung": 68.32,
+     "Geschenke": 33.05,
+     "Hobbys": 49.03
+    }
+   },
+   "2026-11": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 19.72
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 27.33,
+     "Bargeld": 90
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 60.72,
+     "Entertainment": 19.99,
+     "Aktivitäten": 42.92
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 88.66,
+     "Geschenke": 79.3,
+     "Hobbys": 53.17
+    }
+   },
+   "2026-12": {
+    "Einkommen": {
+     "Nettogehalt": 3280,
+     "Kapitalerträge": 18.6
+    },
+    "Versicherungen": {
+     "Berufsunfähigkeit": 68.4,
+     "Auslandskrankenversicherung": 1.9
+    },
+    "Finanzausgaben": {
+     "ETF-Sparpläne": 300,
+     "Bausparer": 50
+    },
+    "Sonstige Verträge": {
+     "Handy": 19.99,
+     "Fitnessstudio / Mitgliedschaften": 34.9,
+     "Cloud Services": 2.99,
+     "Beitrag Haushalt": 1700
+    },
+    "Lebenshaltung": {
+     "Drogerie": 31.4,
+     "Bargeld": 80
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 74.6,
+     "Entertainment": 19.99,
+     "Aktivitäten": 38
+    },
+    "Urlaub": {
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Bekleidung": 49.95,
+     "Geschenke": 84.5,
+     "Hobbys": 42.5
+    }
+   }
+  },
+  "haushalt": {
+   "2022-01": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 9.33
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 414.44,
+     "Drogerie": 35.55,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 92.88,
+     "Parken": 6.91
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 107.74,
+     "Tickets": 24.44
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 30.92
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 62.21,
+     "Heimwerken / Balkon": 15.88
+    }
+   },
+   "2022-02": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 11.06
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 344.99,
+     "Drogerie": 33.43,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 96.02,
+     "Parken": 6.69
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 103.69,
+     "Tickets": 23.09
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 30.3
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 47.17,
+     "Heimwerken / Balkon": 13.77
+    }
+   },
+   "2022-03": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 9.61
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 378.83,
+     "Drogerie": 45.76,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 75.72,
+     "Parken": 6.45
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 107.01,
+     "Tickets": 27.13
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 27.44
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 61.79,
+     "Heimwerken / Balkon": 15.54
+    }
+   },
+   "2022-04": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 419.34,
+     "Drogerie": 37.89,
+     "Bargeld": 40
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 100.34,
+     "Parken": 8.07
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 102.23,
+     "Tickets": 22.08
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 23.9
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 55.87,
+     "Heimwerken / Balkon": 58.18
+    }
+   },
+   "2022-05": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 11.74
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 460.18,
+     "Drogerie": 45.58,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 81.7,
+     "Parken": 7.57
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 110.4,
+     "Tickets": 29.8
+    },
+    "Urlaub": {
+     "Hotel": 210.7,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 26.04
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 54.5,
+     "Heimwerken / Balkon": 40.51
+    }
+   },
+   "2022-06": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10.98
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 395.26,
+     "Drogerie": 32.58,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 82.12,
+     "Parken": 8.34
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 95.22,
+     "Tickets": 23.76
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.42
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 57.3,
+     "Heimwerken / Balkon": 40.58
+    }
+   },
+   "2022-07": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 12.21
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 421.87,
+     "Drogerie": 36.23,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 73.14,
+     "Parken": 8.95
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 98.55,
+     "Tickets": 20.14
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 27.17
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 50.59,
+     "Heimwerken / Balkon": 13.71
+    }
+   },
+   "2022-08": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10.28
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 347.67,
+     "Drogerie": 38.02,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 106.65,
+     "Parken": 9.09
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 84.85,
+     "Tickets": 22.94
+    },
+    "Urlaub": {
+     "Hotel": 533.2,
+     "Reisemittel / Flüge": 326.8
+    },
+    "Shopping": {
+     "Geschenke": 27.64
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 48.42,
+     "Heimwerken / Balkon": 14.73
+    }
+   },
+   "2022-09": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 9.49
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 434.02,
+     "Drogerie": 40.41,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 89.12,
+     "Parken": 6.49
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 93.03,
+     "Tickets": 28.07
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 24.78
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 50.29,
+     "Heimwerken / Balkon": 14.76
+    }
+   },
+   "2022-10": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10.19
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 361.93,
+     "Drogerie": 40.35,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 106.13,
+     "Parken": 6.72
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 75.3,
+     "Tickets": 24.76
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 27.63
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 59.96,
+     "Heimwerken / Balkon": 14.9
+    }
+   },
+   "2022-11": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10.18
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 409.83,
+     "Drogerie": 36.7,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 107.23,
+     "Parken": 7.6
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 107.51,
+     "Tickets": 24.58
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 44.32
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 53.45,
+     "Heimwerken / Balkon": 14.19
+    }
+   },
+   "2022-12": {
+    "Einkommen": {
+     "Zuschüsse": 2900,
+     "Kapitalerträge": 10.69
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1100.8,
+     "Strom": 63.65,
+     "Telefon / Internet": 34.35,
+     "Streamingdienste": 26.65,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.25,
+     "Haftpflicht": 6.4,
+     "Rechtsschutz": 19.2
+    },
+    "Mobilität (fix)": {
+     "Leasing": 248.55,
+     "Versicherung": 52.8,
+     "Steuer": 12.45
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 471,
+     "Drogerie": 34.05,
+     "Bargeld": 40
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 103.43,
+     "Parken": 6.28
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 85.33,
+     "Tickets": 21.72
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 109.45
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 44.09,
+     "Heimwerken / Balkon": 14.71
+    }
+   },
+   "2023-01": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 12.53
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 452.21,
+     "Drogerie": 45,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 90.23,
+     "Parken": 8.22
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 79.65,
+     "Tickets": 30.61
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 31.93
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 44.64,
+     "Heimwerken / Balkon": 11.28
+    }
+   },
+   "2023-02": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 10.85
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 479.03,
+     "Drogerie": 47.31,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 110.21,
+     "Parken": 8.62
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 78.77,
+     "Tickets": 27.02
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.04
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 60.59,
+     "Heimwerken / Balkon": 13.17
+    }
+   },
+   "2023-03": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 10.1
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 369.75,
+     "Drogerie": 41.38,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 101.49,
+     "Parken": 9.69
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 84.51,
+     "Tickets": 26.1
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 29.04
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 53.77,
+     "Heimwerken / Balkon": 13.84
+    }
+   },
+   "2023-04": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 9.06
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 427.23,
+     "Drogerie": 36.7,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 106.43,
+     "Parken": 9.38
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 108.67,
+     "Tickets": 30.75
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 29.4
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 54.64,
+     "Heimwerken / Balkon": 51.51
+    }
+   },
+   "2023-05": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 12.78
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 440.36,
+     "Drogerie": 46.11,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 93.45,
+     "Parken": 6.92
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 90.9,
+     "Tickets": 22.2
+    },
+    "Urlaub": {
+     "Hotel": 220.5,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 30.59
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 57.82,
+     "Heimwerken / Balkon": 59.28
+    }
+   },
+   "2023-06": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 12.57
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 348.99,
+     "Drogerie": 49.31,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 109.43,
+     "Parken": 9.64
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 97.87,
+     "Tickets": 24.23
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 31.13
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 46.32,
+     "Heimwerken / Balkon": 51.88
+    }
+   },
+   "2023-07": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 12.05
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 349,
+     "Drogerie": 50.56,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 93.24,
+     "Parken": 6.8
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 88.08,
+     "Tickets": 24.56
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.06
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 52,
+     "Heimwerken / Balkon": 14.11
+    }
+   },
+   "2023-08": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 9.11
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 375.03,
+     "Drogerie": 44.36,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 104.65,
+     "Parken": 8.57
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 79.34,
+     "Tickets": 23.91
+    },
+    "Urlaub": {
+     "Hotel": 558,
+     "Reisemittel / Flüge": 342
+    },
+    "Shopping": {
+     "Geschenke": 24.15
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 47.44,
+     "Heimwerken / Balkon": 11.98
+    }
+   },
+   "2023-09": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 13.32
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 348.06,
+     "Drogerie": 36.49,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 76.4,
+     "Parken": 7.27
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 110.64,
+     "Tickets": 25.94
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 23.38
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 63.55,
+     "Heimwerken / Balkon": 15.02
+    }
+   },
+   "2023-10": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 11.93
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 488.53,
+     "Drogerie": 41.87,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 109.34,
+     "Parken": 8.39
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 100.82,
+     "Tickets": 23.59
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 29.27
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 62.11,
+     "Heimwerken / Balkon": 13.77
+    }
+   },
+   "2023-11": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 13.29
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 482.71,
+     "Drogerie": 40.75,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 112.21,
+     "Parken": 8.11
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 113.05,
+     "Tickets": 23.26
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 61.32
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 64.09,
+     "Heimwerken / Balkon": 15.87
+    }
+   },
+   "2023-12": {
+    "Einkommen": {
+     "Zuschüsse": 3000,
+     "Kapitalerträge": 11.13
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1152,
+     "Strom": 66.6,
+     "Telefon / Internet": 35.95,
+     "Streamingdienste": 27.9,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 10.7,
+     "Haftpflicht": 6.7,
+     "Rechtsschutz": 20.05
+    },
+    "Mobilität (fix)": {
+     "Leasing": 260.1,
+     "Versicherung": 55.25,
+     "Steuer": 13.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 376.79,
+     "Drogerie": 39.97,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 96.01,
+     "Parken": 6.95
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 96.45,
+     "Tickets": 27.76
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 112.74
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 66.44,
+     "Heimwerken / Balkon": 15.77
+    }
+   },
+   "2024-01": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 11.26
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 484.96,
+     "Drogerie": 43.62,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 80.89,
+     "Parken": 9.92
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 117.25,
+     "Tickets": 25.78
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 29.66
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 61.11,
+     "Heimwerken / Balkon": 16.31
+    }
+   },
+   "2024-02": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 10.14
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 508.57,
+     "Drogerie": 37.6,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 83.12,
+     "Parken": 6.99
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 109.85,
+     "Tickets": 27.15
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 32.31
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 54.86,
+     "Heimwerken / Balkon": 16.61
+    }
+   },
+   "2024-03": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 10.64
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 377.59,
+     "Drogerie": 50.51,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 105.69,
+     "Parken": 7.33
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 93.03,
+     "Tickets": 22.5
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 24.64
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 67.25,
+     "Heimwerken / Balkon": 12.26
+    }
+   },
+   "2024-04": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 12.59
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 499.69,
+     "Drogerie": 41.28,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 87.78,
+     "Parken": 6.99
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 95.84,
+     "Tickets": 24.85
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 27.58
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 58.21,
+     "Heimwerken / Balkon": 45.64
+    }
+   },
+   "2024-05": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 11.66
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 416.64,
+     "Drogerie": 42.08,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 109.98,
+     "Parken": 8.66
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 98.96,
+     "Tickets": 29.48
+    },
+    "Urlaub": {
+     "Hotel": 230.3,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 33.55
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 63.53,
+     "Heimwerken / Balkon": 52.7
+    }
+   },
+   "2024-06": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 11.2
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 407.85,
+     "Drogerie": 46.05,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 79.21,
+     "Parken": 7.48
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 108.19,
+     "Tickets": 27.22
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 28.75
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 68.97,
+     "Heimwerken / Balkon": 56.35
+    }
+   },
+   "2024-07": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 10.42
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 361.78,
+     "Drogerie": 51.8,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 101.78,
+     "Parken": 9.18
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 119.46,
+     "Tickets": 22.05
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 32.76
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 50.72,
+     "Heimwerken / Balkon": 12.77
+    }
+   },
+   "2024-08": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 13.79
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 456.3,
+     "Drogerie": 38.93,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 88.82,
+     "Parken": 9.21
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 85.73,
+     "Tickets": 23.74
+    },
+    "Urlaub": {
+     "Hotel": 582.8,
+     "Reisemittel / Flüge": 357.2
+    },
+    "Shopping": {
+     "Geschenke": 30.48
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 67.91,
+     "Heimwerken / Balkon": 14.86
+    }
+   },
+   "2024-09": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 13
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 429.68,
+     "Drogerie": 44.68,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 87.37,
+     "Parken": 9
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 113.06,
+     "Tickets": 22.27
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 31.02
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 69.57,
+     "Heimwerken / Balkon": 17.28
+    }
+   },
+   "2024-10": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 12.58
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 392.64,
+     "Drogerie": 49.25,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 102.92,
+     "Parken": 8.21
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 106.04,
+     "Tickets": 22.9
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 31.49
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 50.6,
+     "Heimwerken / Balkon": 15.29
+    }
+   },
+   "2024-11": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 9.46
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 411.09,
+     "Drogerie": 52.98,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 110.73,
+     "Parken": 9.97
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 89.91,
+     "Tickets": 24.59
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 61.11
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 47.49,
+     "Heimwerken / Balkon": 12.57
+    }
+   },
+   "2024-12": {
+    "Einkommen": {
+     "Zuschüsse": 3100,
+     "Kapitalerträge": 11.38
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1203.2,
+     "Strom": 69.55,
+     "Telefon / Internet": 37.55,
+     "Streamingdienste": 29.1,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.2,
+     "Haftpflicht": 7,
+     "Rechtsschutz": 20.95
+    },
+    "Mobilität (fix)": {
+     "Leasing": 271.65,
+     "Versicherung": 57.7,
+     "Steuer": 13.65
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 509.46,
+     "Drogerie": 50.47,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 110,
+     "Parken": 9.75
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 82.11,
+     "Tickets": 27.87
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 85.86
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 67.95,
+     "Heimwerken / Balkon": 12.21
+    }
+   },
+   "2025-01": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 10.56
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 524.43,
+     "Drogerie": 48.85,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 103.18,
+     "Parken": 8.84
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 106.07,
+     "Tickets": 26.7
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.56
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 51.14,
+     "Heimwerken / Balkon": 16.04
+    }
+   },
+   "2025-02": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 14.22
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 471.01,
+     "Drogerie": 45.65,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 108.09,
+     "Parken": 7.44
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 100.71,
+     "Tickets": 32.55
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 32.58
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 66.08,
+     "Heimwerken / Balkon": 16.2
+    }
+   },
+   "2025-03": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 11.4
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 527.61,
+     "Drogerie": 37.48,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 98.7,
+     "Parken": 9.99
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 95.17,
+     "Tickets": 28.48
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.35
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 49.92,
+     "Heimwerken / Balkon": 17.59
+    }
+   },
+   "2025-04": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 10.11
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 436.62,
+     "Drogerie": 38,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 89.93,
+     "Parken": 7.95
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 125.47,
+     "Tickets": 23.32
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 26.74
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 69.99,
+     "Heimwerken / Balkon": 50.23
+    }
+   },
+   "2025-05": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 9.75
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 412,
+     "Drogerie": 37.75,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 82.19,
+     "Parken": 7.96
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 103.07,
+     "Tickets": 28.52
+    },
+    "Urlaub": {
+     "Hotel": 237.65,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 34.83
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 59.63,
+     "Heimwerken / Balkon": 58.06
+    }
+   },
+   "2025-06": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 11.77
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 482.38,
+     "Drogerie": 53.57,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 83.07,
+     "Parken": 7.75
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 110.24,
+     "Tickets": 25.79
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 33.64
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 64.66,
+     "Heimwerken / Balkon": 50.56
+    }
+   },
+   "2025-07": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 13.72
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 521.55,
+     "Drogerie": 43.12,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 84.8,
+     "Parken": 8.06
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 87.84,
+     "Tickets": 28.46
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 30.28
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 49.75,
+     "Heimwerken / Balkon": 16.38
+    }
+   },
+   "2025-08": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 13.65
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 451.66,
+     "Drogerie": 44.57,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 104.47,
+     "Parken": 9.31
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 111.54,
+     "Tickets": 30.03
+    },
+    "Urlaub": {
+     "Hotel": 601.4,
+     "Reisemittel / Flüge": 368.6
+    },
+    "Shopping": {
+     "Geschenke": 32.38
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 55.66,
+     "Heimwerken / Balkon": 13.15
+    }
+   },
+   "2025-09": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 11.56
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 494.72,
+     "Drogerie": 39.28,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 85.2,
+     "Parken": 9.21
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 97.92,
+     "Tickets": 30.84
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 34.33
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 55.61,
+     "Heimwerken / Balkon": 13.6
+    }
+   },
+   "2025-10": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 14.27
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 500.13,
+     "Drogerie": 41.3,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 120.3,
+     "Parken": 8.54
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 124.35,
+     "Tickets": 30.14
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.81
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 63.49,
+     "Heimwerken / Balkon": 15.7
+    }
+   },
+   "2025-11": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 9.64
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 465.64,
+     "Drogerie": 52.89,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 81.15,
+     "Parken": 10.26
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 124.59,
+     "Tickets": 24.15
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 49.13
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 71.41,
+     "Heimwerken / Balkon": 13.81
+    }
+   },
+   "2025-12": {
+    "Einkommen": {
+     "Zuschüsse": 3200,
+     "Kapitalerträge": 11.02
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1241.6,
+     "Strom": 71.8,
+     "Telefon / Internet": 38.75,
+     "Streamingdienste": 30.05,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.55,
+     "Haftpflicht": 7.25,
+     "Rechtsschutz": 21.65
+    },
+    "Mobilität (fix)": {
+     "Leasing": 280.35,
+     "Versicherung": 59.55,
+     "Steuer": 14.05
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 2.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 401.01,
+     "Drogerie": 48.56,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 92,
+     "Parken": 9.58
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 111.46,
+     "Tickets": 27.03
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 124.66
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 65.31,
+     "Heimwerken / Balkon": 16.73
+    }
+   },
+   "2026-01": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 11.92
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 450.26,
+     "Drogerie": 50.59,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 120.07,
+     "Parken": 8.97
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 119.51,
+     "Tickets": 24.5
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.06
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 55.15,
+     "Heimwerken / Balkon": 14.25
+    }
+   },
+   "2026-02": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 12.21
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 402.99,
+     "Drogerie": 52.98,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 121.28,
+     "Parken": 10.22
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 121.13,
+     "Tickets": 24.91
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 34.03
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 71.59,
+     "Heimwerken / Balkon": 13.89
+    }
+   },
+   "2026-03": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 13.5
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 385.72,
+     "Drogerie": 41.14,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 89.1,
+     "Parken": 7.31
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 115.49,
+     "Tickets": 27.32
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 32.24
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 53.4,
+     "Heimwerken / Balkon": 13.85
+    }
+   },
+   "2026-04": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 13.82
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 443.24,
+     "Drogerie": 42.45,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 95.28,
+     "Parken": 8.98
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 95.63,
+     "Tickets": 26.35
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 26.8
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 72.81,
+     "Heimwerken / Balkon": 68.63
+    }
+   },
+   "2026-05": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 12.12
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 387.56,
+     "Drogerie": 47.8,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 83.29,
+     "Parken": 9.67
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 118.11,
+     "Tickets": 30.4
+    },
+    "Urlaub": {
+     "Hotel": 245,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 31.72
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 53.96,
+     "Heimwerken / Balkon": 53.68
+    }
+   },
+   "2026-06": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 10.77
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 377.45,
+     "Drogerie": 52.31,
+     "Bargeld": 50
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 102.82,
+     "Parken": 10.64
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 104.18,
+     "Tickets": 32.43
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 26.57
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 73.3,
+     "Heimwerken / Balkon": 62.48
+    }
+   },
+   "2026-07": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 13.78
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 413.63,
+     "Drogerie": 47.9,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 90.83,
+     "Parken": 10.75
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 126.18,
+     "Tickets": 27.91
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.29
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 50.11,
+     "Heimwerken / Balkon": 16.48
+    }
+   },
+   "2026-08": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 10.46
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 500.11,
+     "Drogerie": 45.67,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 93.86,
+     "Parken": 9.73
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 87.97,
+     "Tickets": 26.12
+    },
+    "Urlaub": {
+     "Hotel": 620,
+     "Reisemittel / Flüge": 380
+    },
+    "Shopping": {
+     "Geschenke": 34.16
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 51.59,
+     "Heimwerken / Balkon": 18.14
+    }
+   },
+   "2026-09": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 14.48
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 407.05,
+     "Drogerie": 38.25,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 100.18,
+     "Parken": 9.84
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 92.11,
+     "Tickets": 30.05
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 30.76
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 66.96,
+     "Heimwerken / Balkon": 14.53
+    }
+   },
+   "2026-10": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 14.75
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 547.79,
+     "Drogerie": 48.56,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 106.35,
+     "Parken": 9.51
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 98.14,
+     "Tickets": 34.34
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 25.8
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 69.05,
+     "Heimwerken / Balkon": 18.54
+    }
+   },
+   "2026-11": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 14.27
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 531.81,
+     "Bargeld": 70
+    },
+    "Mobilität (variabel)": {
+     "Parken": 7.73
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 126.15,
+     "Tickets": 28.72
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 71.96,
+     "Heimwerken / Balkon": 17.11
+    }
+   },
+   "2026-12": {
+    "Einkommen": {
+     "Zuschüsse": 3400,
+     "Kapitalerträge": 12.4
+    },
+    "Wohnen (fix)": {
+     "Miete (warm)": 1280,
+     "Strom": 74,
+     "Telefon / Internet": 39.95,
+     "Streamingdienste": 30.98,
+     "GEZ": 18.36
+    },
+    "Versicherungen": {
+     "Hausrat": 11.9,
+     "Haftpflicht": 7.45,
+     "Rechtsschutz": 22.3
+    },
+    "Mobilität (fix)": {
+     "Leasing": 289,
+     "Versicherung": 61.4,
+     "Steuer": 14.5
+    },
+    "Sonstige Verträge": {
+     "Cloud Services": 9.99
+    },
+    "Lebenshaltung": {
+     "Lebensmitteleinkäufe": 412.6,
+     "Drogerie": 48.25,
+     "Bargeld": 60
+    },
+    "Mobilität (variabel)": {
+     "Tanken": 96.4,
+     "Parken": 8.5
+    },
+    "Freizeit & Unterhaltung": {
+     "Restaurant / Lieferservice": 118.7,
+     "Tickets": 64
+    },
+    "Urlaub": {
+     "Hotel": 0,
+     "Reisemittel / Flüge": 0
+    },
+    "Shopping": {
+     "Geschenke": 145.9
+    },
+    "Wohnen (variabel)": {
+     "Einrichtung / Haushaltswaren": 79.9,
+     "Heimwerken / Balkon": 23.45
+    }
+   }
+  }
+ },
+ "vertraege": [
+  {
+   "id": 1,
+   "a": "h",
+   "who": "Fiberline",
+   "c": "1:Telefon / Internet",
+   "cost": 39.95,
+   "end": "2027-01-31",
+   "due": "2026-12-31",
+   "rem": 14
+  },
+  {
+   "id": 2,
+   "a": "h",
+   "who": "Stadtstrom Plus",
+   "c": "1:Strom",
+   "cost": 74,
+   "end": "2027-03-31",
+   "due": "2027-02-17",
+   "rem": 14
+  },
+  {
+   "id": 3,
+   "a": "h",
+   "who": "Lexwerk Rechtsschutz",
+   "c": "2:Rechtsschutz",
+   "cost": 22.3,
+   "end": "2027-06-30",
+   "due": "2027-03-31",
+   "rem": 30
+  },
+  {
+   "id": 4,
+   "a": "h",
+   "who": "Nordhaus Hausrat",
+   "c": "2:Hausrat",
+   "cost": 11.9,
+   "end": "2027-07-31",
+   "due": "2027-04-30",
+   "rem": 30
+  },
+  {
+   "id": 5,
+   "a": "h",
+   "who": "Autowerk Leasing",
+   "c": "4:Leasing",
+   "cost": 289,
+   "end": "2027-09-30",
+   "due": "2027-06-30",
+   "rem": 90
+  },
+  {
+   "id": 6,
+   "a": "p",
+   "who": "Kraftraum Böblingen",
+   "c": "5:Fitnessstudio / Mitgliedschaften",
+   "cost": 34.9,
+   "end": "2027-02-28",
+   "due": "2027-01-28",
+   "rem": 14
+  },
+  {
+   "id": 7,
+   "a": "p",
+   "who": "Mobilfunk Eins",
+   "c": "5:Handy",
+   "cost": 19.99,
+   "end": "2027-05-14",
+   "due": "2027-04-14",
+   "rem": 14
+  },
+  {
+   "id": 8,
+   "a": "p",
+   "who": "Vitalis Berufsunfähigkeit",
+   "c": "2:Berufsunfähigkeit",
+   "cost": 68.4,
+   "end": "2027-12-31",
+   "due": "2027-09-30",
+   "rem": 30
+  }
+ ],
+ "eigene": [
+  {
+   "a": "p",
+   "g": 5,
+   "n": "Beitrag Haushalt",
+   "ab": "2022-01"
+  }
+ ],
+ "ausgeblendet": {
+  "p|0:Zuschüsse": 1,
+  "p|1:Miete (warm)": 1,
+  "p|1:Strom": 1,
+  "p|1:Telefon / Internet": 1,
+  "p|1:Streamingdienste": 1,
+  "p|1:GEZ": 1,
+  "p|1:Hausgeld": 1,
+  "p|2:Hausrat": 1,
+  "p|2:Haftpflicht": 1,
+  "p|2:Rechtsschutz": 1,
+  "p|3:Sonstige Investments": 1,
+  "p|4:Leasing": 1,
+  "p|4:Versicherung": 1,
+  "p|4:Steuer": 1,
+  "p|6:Lebensmitteleinkäufe": 1,
+  "p|7:Tanken": 1,
+  "p|7:Parken": 1,
+  "p|7:Waschen / Instandhaltung": 1,
+  "p|7:Bußgelder": 1,
+  "p|7:Sonstige Kosten": 1,
+  "p|8:Tickets": 1,
+  "p|8:Sonstige Kosten": 1,
+  "p|9:Hotel": 1,
+  "p|9:Sonstige Kosten": 1,
+  "p|11:Einrichtung / Haushaltswaren": 1,
+  "p|11:Heimwerken / Balkon": 1,
+  "p|11:Sonstige Kosten": 1,
+  "h|0:Nettogehalt": 1,
+  "h|1:Hausgeld": 1,
+  "h|2:Berufsunfähigkeit": 1,
+  "h|2:Auslandskrankenversicherung": 1,
+  "h|3:ETF-Sparpläne": 1,
+  "h|3:Sonstige Investments": 1,
+  "h|3:Bausparer": 1,
+  "h|5:Handy": 1,
+  "h|5:Fitnessstudio / Mitgliedschaften": 1,
+  "h|7:Waschen / Instandhaltung": 1,
+  "h|7:Bußgelder": 1,
+  "h|7:Sonstige Kosten": 1,
+  "h|8:Entertainment": 1,
+  "h|8:Aktivitäten": 1,
+  "h|8:Sonstige Kosten": 1,
+  "h|9:Sonstige Kosten": 1,
+  "h|10:Bekleidung": 1,
+  "h|10:Hobbys": 1,
+  "h|11:Sonstige Kosten": 1
+ },
+ "rezepte": [
+  {
+   "id": 1,
+   "n": "Kürbis-Linsen-Curry",
+   "min": 35,
+   "por": 2,
+   "veg": true,
+   "fav": true,
+   "ing": [
+    {
+     "n": "Hokkaido-Kürbis",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Zwiebeln",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Rote Linsen",
+     "q": 150,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Kokosmilch",
+     "q": 400,
+     "u": "ml",
+     "b": false
+    },
+    {
+     "n": "Currypulver",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Olivenöl",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Kürbis waschen, entkernen und in Würfel schneiden. Zwiebel fein hacken.",
+    "Zwiebel in Öl glasig dünsten, Currypulver kurz mitrösten.",
+    "Kürbis, Linsen, Kokosmilch und 200 ml Wasser zugeben. 20 Minuten köcheln lassen.",
+    "Mit Salz abschmecken."
+   ]
+  },
+  {
+   "id": 2,
+   "n": "Flammkuchen",
+   "min": 25,
+   "por": 2,
+   "veg": true,
+   "fav": false,
+   "ing": [
+    {
+     "n": "Flammkuchenteig",
+     "q": 1,
+     "u": "Packung",
+     "b": false
+    },
+    {
+     "n": "Schmand",
+     "q": 200,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Zwiebeln",
+     "q": 2,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Ofen auf 220 Grad Ober- und Unterhitze vorheizen.",
+    "Teig ausrollen, mit gesalzenem Schmand bestreichen.",
+    "Zwiebeln in feine Ringe schneiden und darauf verteilen.",
+    "12 bis 15 Minuten backen, bis der Rand braun ist."
+   ]
+  },
+  {
+   "id": 3,
+   "n": "Spaghetti mit Tomatensauce",
+   "min": 20,
+   "por": 2,
+   "veg": true,
+   "fav": true,
+   "ing": [
+    {
+     "n": "Spaghetti",
+     "q": 250,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Passierte Tomaten",
+     "q": 400,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Zwiebeln",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Parmesan",
+     "q": 50,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Olivenöl",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Zwiebel fein würfeln und in Öl andünsten.",
+    "Tomaten zugeben, salzen und 15 Minuten köcheln lassen.",
+    "Spaghetti in Salzwasser garen, mit der Sauce mischen und mit Parmesan servieren."
+   ]
+  },
+  {
+   "id": 4,
+   "n": "Lachs mit Ofengemüse",
+   "min": 40,
+   "por": 2,
+   "veg": false,
+   "fav": false,
+   "ing": [
+    {
+     "n": "Lachsfilet",
+     "q": 300,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Zucchini",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Paprika",
+     "q": 2,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Kartoffeln",
+     "q": 400,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Olivenöl",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Gemüse in Stücke schneiden, mit Öl und Salz mischen.",
+    "Bei 200 Grad 25 Minuten im Ofen garen.",
+    "Lachs dazulegen und weitere 12 Minuten garen."
+   ]
+  },
+  {
+   "id": 5,
+   "n": "Linsensuppe",
+   "min": 45,
+   "por": 2,
+   "veg": true,
+   "fav": false,
+   "ing": [
+    {
+     "n": "Tellerlinsen",
+     "q": 200,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Möhren",
+     "q": 3,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Kartoffeln",
+     "q": 300,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Zwiebeln",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Gemüsebrühe",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Gemüse klein schneiden und in einem großen Topf andünsten.",
+    "Linsen und 1 l Brühe zugeben.",
+    "35 Minuten köcheln lassen, bis die Linsen weich sind. Abschmecken."
+   ]
+  },
+  {
+   "id": 6,
+   "n": "Hähnchen-Wraps",
+   "min": 20,
+   "por": 2,
+   "veg": false,
+   "fav": true,
+   "ing": [
+    {
+     "n": "Hähnchenbrust",
+     "q": 300,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Wraps",
+     "q": 4,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Salat",
+     "q": 1,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Joghurt",
+     "q": 150,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Olivenöl",
+     "q": 0,
+     "u": "",
+     "b": true
+    },
+    {
+     "n": "Salz",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Hähnchen in Streifen schneiden, salzen und in Öl durchbraten.",
+    "Salat waschen und zerkleinern.",
+    "Wraps erwärmen, mit Joghurt bestreichen und füllen."
+   ]
+  },
+  {
+   "id": 7,
+   "n": "Gemüsereis mit Ei",
+   "min": 25,
+   "por": 2,
+   "veg": true,
+   "fav": false,
+   "ing": [
+    {
+     "n": "Reis",
+     "q": 160,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Möhren",
+     "q": 2,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Erbsen",
+     "q": 150,
+     "u": "g",
+     "b": false
+    },
+    {
+     "n": "Eier",
+     "q": 3,
+     "u": "Stück",
+     "b": false
+    },
+    {
+     "n": "Sojasauce",
+     "q": 0,
+     "u": "",
+     "b": true
+    }
+   ],
+   "st": [
+    "Reis garen und etwas abkühlen lassen.",
+    "Möhren würfeln und mit den Erbsen anbraten.",
+    "Reis und verquirlte Eier zugeben, stocken lassen und mit Sojasauce würzen."
+   ]
+  }
+ ],
+ "plan": {
+  "2026-12-14": {
+   "id": 7,
+   "b": 1
+  },
+  "2026-12-15": {
+   "id": 6,
+   "b": 1
+  },
+  "2026-12-19": {
+   "id": 1
+  },
+  "2026-12-20": {
+   "id": 2
+  }
+ },
+ "artikel": [
+  {
+   "n": "Bananen",
+   "q": 6,
+   "u": "Stück"
+  },
+  {
+   "n": "Milch",
+   "q": 2,
+   "u": "l"
+  },
+  {
+   "n": "Spülmaschinentabs",
+   "q": 1,
+   "u": "Packung"
+  }
+ ],
+ "angehakt": {},
+ "portionen": {},
+ "erledigt": {
+  "flammkuchenteig|Packung": 1
+ },
+ "haeufig": {},
+ "notizen": {},
+ "bereich": "h"
+}

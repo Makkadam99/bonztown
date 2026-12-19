@@ -1,0 +1,21 @@
+{
+  "name": "haushalts-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node bauen.mjs",
+    "start": "node bauen.mjs && node test/server.mjs",
+    "test": "node test/kern.test.mjs",
+    "test:ui": "node bauen.mjs && node test/ui.test.mjs",
+    "format": "prettier --write src bauen.mjs test"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+app/
+.DS_Store
+.claude/settings.local.json
+
+# Echte Finanzdaten gehören nie ins Repo (Sicherungen und Excel-Dateien)
+haushalt-*.json
+*.xlsx
+*.xls
+*.csv
+daten/
