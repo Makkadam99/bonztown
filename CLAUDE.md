@@ -35,6 +35,7 @@ Persönliche Web-App für Finanzen, Einkaufsliste und Essen. Genutzt wird sie vo
 - Ausgeblendete Kategorien bleiben in Monaten sichtbar, in denen ein Betrag steht
 - Angehaktes oder eingeplantes Gericht bringt seine Zutaten auf die Liste. Angehakt und eingeplant zählt einmal, zwei geplante Tage zählen doppelt. Gleiche Zutaten werden addiert, Mengen folgen der Portionszahl
 - Häkchen entfernen nimmt nur die Menge dieses Gerichts weg, Eigenes bleibt
+- Bekannte Produkte mit Abteilung stehen in `KNOWN`, eigene Produkte des Nutzers in `produkte` (`{ Name: Abteilung }`). Eigene gehen vor
 - Grundzutaten stehen getrennt unter „Noch da?“
 - „Erledigte entfernen“ schließt ein Gericht erst ab, wenn alle seine Zutaten gekauft sind
 

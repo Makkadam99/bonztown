@@ -53,6 +53,29 @@ try {
   await knopf('Rückgängig');
   await enthaelt('500 g');
 
+  // Eigenes Produkt: anlegen, vorschlagen, löschen
+  await s.getByLabel('Artikel hinzufügen').fill('2 l Kokoswasser');
+  await knopf('Eigenes Produkt anlegen');
+  assert.equal(await s.getByLabel('Name des Produkts').inputValue(), 'Kokoswasser');
+  await knopf('Getränke', true);
+  if (process.env.BILD) await s.screenshot({ path: process.env.BILD + '/prod.png' });
+  await knopf('Speichern und auf die Liste');
+  await enthaelt('Kokoswasser hinzugefügt.', 'Getränke', '2 l');
+  await knopf('Rückgängig');
+  await s.getByLabel('Artikel hinzufügen').fill('Kokoswasser');
+  await knopf('Eigenes Produkt anlegen');
+  await knopf('Speichern und auf die Liste');
+  await s.reload();
+  await knopf('Einkauf', true);
+  await enthaelt('Kokoswasser');
+  await knopf('Eigenes Produkt anlegen');
+  await enthaelt('Deine Produkte');
+  await knopf('Kokoswasser löschen');
+  await enthaelt('Kokoswasser gelöscht.');
+  await s.getByLabel('Artikel hinzufügen').fill('zwie');
+  await enthaelt('Zwiebeln (rot)');
+  if (process.env.BILD) await s.screenshot({ path: process.env.BILD + '/suche.png' });
+
   // Export, Import, Löschen
   await knopf('Start', true);
   await knopf('Daten sichern');

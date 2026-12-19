@@ -7,6 +7,7 @@ export function Ansicht({
   wk,
   wp,
   pk,
+  pr,
   de,
   rf,
   fi,
@@ -445,17 +446,30 @@ export function Ansicht({
           </main>
           <div style="flex: none; background: var(--sf); padding: 2px 12px 10px; border-top: 1px solid var(--ln)">
             <div style="display: flex; align-items: center; min-height: 44px">
-              {ek.sug.map((x) => (
-                <>
-                  <button
-                    type="button"
-                    onClick={x.add}
-                    style={`flex: 1 1 auto; min-height: 44px; padding: 0 6px; border: 0; border-left: ${x.bl}; background: transparent; font-size: 16px; font-weight: 500; color: var(--ac)`}
-                  >
-                    {x.n}
-                  </button>
-                </>
-              ))}
+              <div
+                class="scr"
+                style="flex: 1; min-width: 0; display: flex; align-items: center; overflow-x: auto; scrollbar-width: none"
+              >
+                {ek.sug.map((x) => (
+                  <>
+                    <button
+                      type="button"
+                      onClick={x.add}
+                      style={`flex: 1 0 auto; min-height: 44px; padding: 0 10px; border: 0; border-left: ${x.bl}; background: transparent; font-size: 16px; font-weight: 500; white-space: nowrap; color: var(--ac)`}
+                    >
+                      {x.n}
+                    </button>
+                  </>
+                ))}
+              </div>
+              <button
+                type="button"
+                aria-label="Eigenes Produkt anlegen"
+                onClick={ek.eigen}
+                style="flex: none; min-height: 44px; padding: 0 6px 0 12px; border: 0; border-left: 1px solid var(--bd); background: transparent; font-size: 16px; font-weight: 600; color: var(--ac)"
+              >
+                + Eigenes
+              </button>
             </div>
             <div style="display: flex; align-items: center; gap: 4px">
               <input
@@ -2739,6 +2753,89 @@ export function Ansicht({
               <span>Essen</span>
             </button>
           </nav>
+        </>
+      )}
+      {v.prod && (
+        <>
+          <div style="position: absolute; inset: 0; background: rgba(10,12,16,0.45); display: flex; flex-direction: column; justify-content: flex-end">
+            <section
+              aria-label="Eigenes Produkt"
+              style="max-height: 85%; box-sizing: border-box; border-radius: 20px 20px 0 0; background: var(--bg); padding: 8px 24px calc(env(safe-area-inset-bottom, 0px) + 10px); display: flex; flex-direction: column"
+            >
+              <div style="flex: none; min-height: 52px; display: flex; align-items: center; justify-content: space-between">
+                <h2 style="margin: 0; font-size: 20px; font-weight: 600">Eigenes Produkt</h2>
+                <button
+                  type="button"
+                  onClick={pr.close}
+                  style="border: 0; background: transparent; padding: 0; min-height: 44px; font-size: 17px; color: var(--ac)"
+                >
+                  Abbrechen
+                </button>
+              </div>
+              <div class="scr" style="min-height: 0; overflow-y: auto; scrollbar-width: none; padding: 4px 2px 0">
+                <input
+                  type="text"
+                  aria-label="Name des Produkts"
+                  placeholder="Name, z. B. Kokoswasser"
+                  value={pr.n}
+                  onInput={pr.type}
+                  style="width: 100%; height: 48px; box-sizing: border-box; padding: 0 14px; border: 1px solid var(--bd); border-radius: 12px; background: var(--bg); color: var(--tx); font-size: 17px"
+                />
+                {pr.err && (
+                  <p role="alert" style="margin: 8px 0 0; font-size: 15px; font-weight: 600">
+                    {pr.err}
+                  </p>
+                )}
+                <h3 style="margin: 16px 0 8px; font-size: 15px; font-weight: 600; color: var(--mu)">Abteilung</h3>
+                <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+                  {pr.areas.map((x) => (
+                    <button
+                      type="button"
+                      aria-pressed={x.on}
+                      onClick={x.tap}
+                      style={`min-height: 44px; padding: 0 8px; border: 1px solid ${x.bd}; border-radius: 12px; background: ${x.bg}; color: ${x.c}; font-size: 16px; font-weight: 500`}
+                    >
+                      {x.n}
+                    </button>
+                  ))}
+                </div>
+                {pr.hasR && (
+                  <section>
+                    <h3 style="margin: 20px 0 0; font-size: 15px; font-weight: 600; color: var(--mu)">
+                      Deine Produkte
+                    </h3>
+                    {pr.rows.map((x) => (
+                      <div style="display: flex; align-items: center; border-bottom: 1px solid var(--ln)">
+                        <button
+                          type="button"
+                          onClick={x.tap}
+                          style="flex: 1; min-width: 0; min-height: 52px; border: 0; background: transparent; padding: 0; text-align: left; color: inherit; display: flex; flex-direction: column; justify-content: center"
+                        >
+                          <span style="font-size: 17px; overflow-wrap: anywhere">{x.n}</span>
+                          <span style="font-size: 14px; color: var(--mu)">{x.ar}</span>
+                        </button>
+                        <button
+                          type="button"
+                          aria-label={x.lab}
+                          onClick={x.weg}
+                          style="flex: none; min-height: 44px; padding: 0 0 0 12px; border: 0; background: transparent; font-size: 16px; color: var(--ac)"
+                        >
+                          Löschen
+                        </button>
+                      </div>
+                    ))}
+                  </section>
+                )}
+              </div>
+              <button
+                type="button"
+                onClick={pr.ok}
+                style="flex: none; width: 100%; height: 48px; margin-top: 14px; border: 0; border-radius: 12px; background: var(--ac); color: var(--on); font-size: 17px; font-weight: 600"
+              >
+                Speichern und auf die Liste
+              </button>
+            </section>
+          </div>
         </>
       )}
       {v.pick && (

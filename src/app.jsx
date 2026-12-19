@@ -92,6 +92,7 @@ class App extends Component {
       err: '',
       sicher: null,
       imp: null,
+      prod: null,
       breit: innerWidth >= 1000,
     };
   }
@@ -193,8 +194,10 @@ class App extends Component {
           : 'Die Zutaten stehen schon auf der Liste.');
     this.say(t, { D: N, view: null }, D);
   }
-  addItem(raw) {
-    const { D, heute } = this.state;
+  addItem(raw, p) {
+    const alt = this.state.D,
+      heute = this.state.heute,
+      D = (p && p.D) || alt;
     raw = raw.trim();
     if (!raw) return;
     const m = raw.match(/^(\d+(?:[.,]\d+)?)\s*(kg|g|ml|l|Stück|Stk\.?|Packung(?:en)?|Pck\.?|Dosen?|Bund)?\s+(.+)$/i);
@@ -217,7 +220,7 @@ class App extends Component {
     }
     n = n[0].toUpperCase() + n.slice(1);
     if (!m && K.liste(D, heute).open.some((x) => x.n.toLowerCase() === n.toLowerCase())) {
-      this.say(n + ' steht schon auf der Liste.', { txt: '' });
+      this.say(n + ' steht schon auf der Liste.', { ...p, txt: '' }, p && alt);
       return;
     }
     const haeufig = { ...D.haeufig, [n]: (D.haeufig[n] || 0) + 1 };
@@ -232,7 +235,20 @@ class App extends Component {
       if (rest) erledigt[schluessel] = rest.q;
       else delete erledigt[schluessel];
     }
-    this.say(n + ' hinzugefügt.', { D: { ...D, artikel: artikel.concat({ n, q, u }), haeufig, erledigt }, txt: '' }, D);
+    this.say(
+      n + ' hinzugefügt.',
+      { ...p, D: { ...D, artikel: artikel.concat({ n, q, u }), haeufig, erledigt }, txt: '' },
+      alt,
+    );
+  }
+  // Eigenes Produkt merken und gleich auf die Liste setzen
+  addProdukt() {
+    const { D, prod, txt } = this.state;
+    let n = prod.n.trim();
+    if (!n) return this.put({ prod: { ...prod, err: 'Gib noch einen Namen ein.' } });
+    n = n[0].toUpperCase() + n.slice(1);
+    const menge = (txt.trimStart().match(K.MENGE) || [''])[0];
+    this.addItem(menge + n, { D: K.mitProdukt(D, n, prod.ar), view: null, prod: null });
   }
   // ---- Monatsabschluss ----
   openAb(y, m, nurFehlende, eine) {
@@ -451,10 +467,11 @@ class App extends Component {
     const o = { v: {}, tb: {}, err: s.err, hasErr: !!s.err, fehler: s.speicherfehler },
       V = o.v,
       vw = s.view;
-    const sheet = ['pick', 'imp'].includes(vw),
+    const sheet = ['pick', 'imp', 'prod'].includes(vw),
       full = vw && !sheet && vw !== 'rez';
     V.start = !vw && s.tab === 'start';
-    V.einkauf = !vw && s.tab === 'einkauf';
+    V.einkauf = s.tab === 'einkauf' && (!vw || vw === 'prod');
+    V.prod = vw === 'prod';
     const es = s.tab === 'essen' && (!vw || vw === 'pick');
     V.rez = es && s.esc === 'r';
     V.woche = es && s.esc === 'w';
@@ -608,8 +625,12 @@ class App extends Component {
         sug: K.vorschlaege(D, L.open, s.txt).map((n, i) => ({
           n,
           bl: i ? '1px solid var(--ln)' : '0',
-          add: () => this.addItem((s.txt.match(/^\d+\S*\s+/) || [''])[0] + n),
+          add: () => this.addItem((s.txt.trimStart().match(K.MENGE) || [''])[0] + n),
         })),
+        eigen: () => {
+          const n = s.txt.trimStart().replace(K.MENGE, '').trim();
+          this.put({ view: 'prod', prod: { n, ar: K.areaOf(n, D.produkte), err: '' }, toast: null });
+        },
       };
     }
     const pin = (r) => {
@@ -691,6 +712,35 @@ class App extends Component {
           tap: P({ view: 'pick', day: t, toast: null }),
         };
       });
+    }
+    if (V.prod) {
+      const p = s.prod,
+        setz = (x) => this.put({ prod: { ...this.state.prod, err: '', ...x } });
+      o.pr = {
+        n: p.n,
+        err: p.err,
+        type: (e) => setz({ n: e.target.value }),
+        close: P({ view: null, prod: null }),
+        areas: K.AREAS.map((n) => ({
+          n,
+          on: n === p.ar,
+          bg: n === p.ar ? 'var(--ab)' : 'transparent',
+          bd: n === p.ar ? 'var(--ac)' : 'var(--ln)',
+          c: n === p.ar ? 'var(--ac)' : 'var(--tx)',
+          tap: () => setz({ ar: n }),
+        })),
+        ok: () => this.addProdukt(),
+        rows: Object.keys(D.produkte)
+          .sort((x, y) => x.localeCompare(y, 'de'))
+          .map((n) => ({
+            n,
+            ar: D.produkte[n],
+            tap: () => setz({ n, ar: D.produkte[n] }),
+            lab: n + ' löschen',
+            weg: () => this.say(n + ' gelöscht.', { D: K.ohneProdukt(D, n), view: null, prod: null }, D),
+          })),
+      };
+      o.pr.hasR = o.pr.rows.length > 0;
     }
     if (V.pick) {
       const pd = D.plan[s.day];

@@ -41,28 +41,30 @@ const OG = 'Obst & Gemüse',
   VR = 'Vorrat',
   BR = 'Brot & Backwaren',
   TK = 'Tiefkühl',
+  GE = 'Getränke',
   DR = 'Drogerie',
   SO = 'Sonstiges';
-export const AREAS = [OG, BR, KR, VR, TK, DR, SO];
+export const AREAS = [OG, BR, KR, VR, TK, GE, DR, SO];
 const KNOWN = {};
 for (const [a, t] of [
   [
     OG,
-    'Äpfel,Bananen,Tomaten,Gurke,Zwiebeln,Knoblauch,Kartoffeln,Möhren,Paprika,Zucchini,Salat,Zitronen,Brokkoli,Champignons,Spinat,Hokkaido-Kürbis,Ingwer,Avocado,Trauben,Birnen,Orangen,Erdbeeren,Lauch,Aubergine,Feldsalat,Petersilie,Basilikum,Koriander',
+    'Äpfel,Bananen,Tomaten,Gurke,Zwiebeln,Knoblauch,Kartoffeln,Möhren,Paprika,Zucchini,Salat,Zitronen,Brokkoli,Champignons,Spinat,Hokkaido-Kürbis,Ingwer,Avocado,Trauben,Birnen,Orangen,Erdbeeren,Lauch,Aubergine,Feldsalat,Petersilie,Basilikum,Koriander,Ananas,Edamame,Karotten,Lauchzwiebeln,Limetten,Mandarinen,Pak Choi,Pilze,Spinat (frisch),Suppengemüse,Süßkartoffeln,Zwiebeln (gelb),Zwiebeln (rot),Dill',
   ],
-  [BR, 'Brot,Brötchen,Toast,Wraps,Croissants,Fladenbrot,Baguette'],
+  [BR, 'Brot,Brötchen,Toast,Wraps,Croissants,Fladenbrot,Baguette,Aufbackbrötchen,Eiweißbrot'],
   [
     KR,
-    'Milch,Butter,Joghurt,Käse,Eier,Quark,Sahne,Schmand,Mozzarella,Parmesan,Feta,Frischkäse,Schinken,Salami,Lachsfilet,Hähnchenbrust,Hackfleisch,Tofu,Flammkuchenteig,Margarine,Crème fraîche,Hafermilch,Speck',
+    'Milch,Butter,Joghurt,Käse,Eier,Quark,Sahne,Schmand,Mozzarella,Parmesan,Feta,Frischkäse,Schinken,Salami,Lachsfilet,Hähnchenbrust,Hackfleisch,Tofu,Flammkuchenteig,Margarine,Crème fraîche,Hafermilch,Speck,Almette,Blätterteig,Gyoza,Halloumi,Körniger Frischkäse,Mandelmilch,Mozzarella gerieben,Sahne (vegan),Sandwichscheiben,Skyr',
   ],
   [
     VR,
-    'Kaffee,Nudeln,Spaghetti,Reis,Mehl,Zucker,Haferflocken,Mineralwasser,Passierte Tomaten,Dosentomaten,Tomatenmark,Kokosmilch,Rote Linsen,Tellerlinsen,Kichererbsen,Kidneybohnen,Mais,Thunfisch,Müsli,Marmelade,Honig,Schokolade,Chips,Tee,Salz,Pfeffer,Olivenöl,Essig,Senf,Ketchup,Sojasauce,Gemüsebrühe,Currypulver,Backpulver,Saft,Apfelsaft,Bier,Wein,Nüsse,Couscous',
+    'Kaffee,Nudeln,Spaghetti,Reis,Mehl,Zucker,Haferflocken,Passierte Tomaten,Dosentomaten,Tomatenmark,Kokosmilch,Rote Linsen,Tellerlinsen,Kichererbsen,Kidneybohnen,Mais,Thunfisch,Müsli,Marmelade,Honig,Schokolade,Chips,Tee,Salz,Pfeffer,Olivenöl,Essig,Senf,Ketchup,Sojasauce,Gemüsebrühe,Currypulver,Backpulver,Nüsse,Couscous,Bohnen,Glasnudeln,Hafersahne,Mandeln,Reispapier,Tortellini,Erdnussbutter,Gewürzgurken,Gehackte Tomaten,Nutella,Oliven,Paprika edelsüß,Röstzwiebeln,Sesam,Sonnenblumenöl,Teriyakisauce',
   ],
-  [TK, 'Pizza,Erbsen,Pommes,Eis,Beeren,Fischstäbchen'],
+  [TK, 'Pizza,Erbsen,Pommes,Eis,Beeren,Fischstäbchen,TK-Früchte'],
+  [GE, 'Mineralwasser,Saft,Apfelsaft,Bier,Wein,Limo,Paulaner Spezi,Radler,Sodastream-Flasche,Sprudel'],
   [
     DR,
-    'Toilettenpapier,Waschmittel,Zahnpasta,Spülmaschinentabs,Müllbeutel,Küchenrolle,Duschgel,Shampoo,Deo,Spülmittel,Taschentücher,Seife,Rasierklingen,Weichspüler',
+    'Toilettenpapier,Waschmittel,Zahnpasta,Spülmaschinentabs,Müllbeutel,Küchenrolle,Duschgel,Shampoo,Deo,Spülmittel,Taschentücher,Seife,Rasierklingen,Weichspüler,Achselpads,Alufolie,Allzwecktücher,Abflussreiniger,Backpapier,Badreiniger,Bürstenaufsätze,Feuchttücher (Auto),Feuchttücher (Haushalt),Frischhaltefolie,Klarspüler,Klopapier,Kloreiniger,Klosteine,Mülltüten (klein),Mülltüten (35–40 l),Natron,Rohrreiniger,Spülmaschinensalz,Tempos,Wattestäbchen,Wattepads,WC-Reiniger,Zahnpasta (Elmex sensitive),Zahnseide',
   ],
 ])
   for (const n of t.split(',')) KNOWN[n] = a;
@@ -81,6 +83,7 @@ export const leer = () => ({
   artikel: [],
   erledigt: {},
   haeufig: {},
+  produkte: {},
   bereich: 'p',
   gesichert: null,
 });
@@ -253,18 +256,26 @@ export const geplant = (D, id, heute) =>
     .sort();
 export const mal = (D, id, heute) => Math.max(D.angehakt[id] ? 1 : 0, geplant(D, id, heute).length);
 const keyOf = (n, u) => n.toLowerCase() + '|' + u;
-export const areaOf = (n, rec = []) => {
-  const k = Object.keys(KNOWN).find((x) => x.toLowerCase() === n.toLowerCase());
-  if (k) return KNOWN[k];
-  return SO;
+const finde = (o, n) => Object.keys(o).find((x) => x.toLowerCase() === n.toLowerCase());
+// Eigene Produkte gehen vor, damit sich auch die Abteilung eines bekannten Produkts ändern lässt
+export const areaOf = (n, eigene = {}) => eigene[finde(eigene, n)] || KNOWN[finde(KNOWN, n)] || SO;
+export const ohneProdukt = (D, n) => {
+  const weg = (o) => Object.fromEntries(Object.entries(o).filter(([k]) => k.toLowerCase() !== n.toLowerCase()));
+  return { ...D, produkte: weg(D.produkte), haeufig: weg(D.haeufig) };
 };
+export const mitProdukt = (D, n, ar) => ({
+  ...D,
+  produkte: { ...ohneProdukt(D, n).produkte, [n]: AREAS.includes(ar) ? ar : SO },
+});
+// Menge am Anfang einer Eingabe, z. B. "2 l " oder "500g "
+export const MENGE = /^\d+(?:[.,]\d+)?\s*(?:(?:kg|g|ml|l|Stück|Stk\.?|Packung(?:en)?|Pck\.?|Dosen?|Bund)\s+|\s)\s*/i;
 function summen(D, heute) {
   const it = {},
     ba = {};
   const add = (n, q0, u0, src) => {
     const [q, u] = norm(q0 || 0, u0 || ''),
       k = keyOf(n, u),
-      e = it[k] || (it[k] = { k, n, u, ar: areaOf(n), q: 0, src: [] });
+      e = it[k] || (it[k] = { k, n, u, ar: areaOf(n, D.produkte), q: 0, src: [] });
     e.q += q;
     if (src && !e.src.includes(src)) e.src.push(src);
   };
@@ -340,19 +351,29 @@ export function tageswechsel(D, heute) {
   return { ...ohne(D, { ...D, plan }, gestern), plan };
 }
 export function vorschlaege(D, offen, text) {
-  const w = text
-      .trim()
-      .replace(/^\d+\S*\s+/, '')
-      .toLowerCase(),
+  // Akzente und Umlaute sind bei der Suche egal: "apfel" findet "Äpfel"
+  const einfach = (x) =>
+      x
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, ''),
+    w = einfach(text.trimStart().replace(MENGE, '').trim()),
     on = new Set(offen.map((x) => x.n.toLowerCase()));
   const alle = [
     ...new Set([
       ...Object.keys(D.haeufig).sort((a, b) => D.haeufig[b] - D.haeufig[a]),
       ...STANDARD,
-      ...(w ? Object.keys(KNOWN) : []),
+      ...(w ? [...Object.keys(D.produkte), ...Object.keys(KNOWN)] : []),
     ]),
   ];
-  return alle.filter((n) => !on.has(n.toLowerCase()) && (!w || n.toLowerCase().startsWith(w))).slice(0, 4);
+  const frei = alle.filter((n, i) => {
+    const k = n.toLowerCase();
+    return !on.has(k) && alle.findIndex((x) => x.toLowerCase() === k) === i;
+  });
+  if (!w) return frei.slice(0, 4);
+  // Erst Treffer am Wortanfang, dann mitten im Namen
+  const vorn = frei.filter((n) => einfach(n).startsWith(w));
+  return vorn.concat(frei.filter((n) => !vorn.includes(n) && einfach(n).includes(w))).slice(0, 8);
 }
 
 // ---- Export und Import ----
@@ -447,6 +468,7 @@ export function importieren(text) {
     .map((x) => ({ n: txt(x.n), q: +x.q || 0, u: txt(x.u) }));
   for (const f of ['erledigt', 'haeufig'])
     for (const [k, v] of Object.entries(obj(j[f]))) if (Number.isFinite(+v)) D[f][k] = +v;
+  for (const [n, ar] of Object.entries(obj(j.produkte))) if (n && AREAS.includes(ar)) D.produkte[n] = ar;
   for (const k in obj(j.ausgeblendet)) D.ausgeblendet[k] = 1;
   for (const [k, v] of Object.entries(obj(j.notizen))) D.notizen[k] = txt(v);
   D.bereich = j.bereich === 'h' ? 'h' : 'p';

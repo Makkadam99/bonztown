@@ -94,6 +94,24 @@ assert.equal(
   1500,
 );
 assert.equal(K.qty(1500, 'g'), '1,5\u00a0kg');
+// Produktsuche und eigene Produkte
+const sug = (t, d = K.leer()) => K.vorschlaege(d, [], t);
+assert.equal(sug('Mandelm')[0], 'Mandelmilch');
+assert.equal(sug('2 l Hafermi')[0], 'Hafermilch');
+assert.equal(sug('500g meh')[0], 'Mehl');
+assert.equal(sug('2 Limo')[0], 'Limo');
+assert.equal(sug('apfel')[0], 'Äpfel');
+assert(sug('frischk').includes('Körniger Frischkäse'));
+assert.equal(K.areaOf('Sprudel'), 'Getränke');
+let E = K.mitProdukt(K.leer(), 'Kokoswasser', 'Getränke');
+assert.equal(sug('kokosw', E)[0], 'Kokoswasser');
+assert.equal(K.liste({ ...E, artikel: [{ n: 'kokoswasser', q: 1, u: 'l' }] }, H).open[0].ar, 'Getränke');
+assert.deepEqual(K.importieren(JSON.stringify(K.exportieren(E, H))).produkte, { Kokoswasser: 'Getränke' });
+E = K.mitProdukt(E, 'KOKOSWASSER', 'Vorrat');
+assert.deepEqual(E.produkte, { KOKOSWASSER: 'Vorrat' });
+assert.deepEqual(K.ohneProdukt(E, 'Kokoswasser').produkte, {});
+// Alte Sicherungen kennen noch keine eigenen Produkte
+assert.deepEqual(K.importieren('{"app":"Haushalts-App","version":1,"monate":{}}').produkte, {});
 // Import-Fehler
 for (const t of [
   'x',
