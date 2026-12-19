@@ -1,7 +1,7 @@
 // Kleiner Webserver für die fertige App: http://localhost:8080
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { extname, normalize } from 'node:path';
+import { extname, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ORDNER = fileURLToPath(new URL('../app', import.meta.url));
@@ -15,7 +15,7 @@ const TYP = {
 export const starten = (port) =>
   new Promise((ok) => {
     const s = createServer(async (req, res) => {
-      const pfad = normalize(decodeURIComponent(req.url.split('?')[0])).replace(/^(\.\.[/\\])+/, '');
+      const pfad = posix.normalize(decodeURIComponent(req.url.split('?')[0]).replaceAll('\\', '/'));
       try {
         const datei = pfad === '/' ? '/index.html' : pfad;
         const inhalt = await readFile(ORDNER + datei);

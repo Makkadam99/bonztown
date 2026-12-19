@@ -1,5 +1,7 @@
 :root {
   color-scheme: light;
+  /* Statusleiste plus Abstand: iOS zeichnet den Bereich knapp darunter weich */
+  --oben: calc(env(safe-area-inset-top, 0px) + 20px);
   --bg: #ffffff;
   --tx: #16181d;
   --mu: #636873;

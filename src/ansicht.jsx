@@ -36,7 +36,7 @@ export function Ansicht({
         <>
           <div
             role="alert"
-            style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 8px) 24px 10px; background: var(--ab); font-size: 15px; line-height: 1.35; font-weight: 600"
+            style="flex: none; padding: calc(var(--oben) + 8px) 24px 10px; background: var(--ab); font-size: 15px; line-height: 1.35; font-weight: 600"
           >
             {fehler}
           </div>
@@ -46,7 +46,7 @@ export function Ansicht({
         <>
           <main
             class="scr"
-            style="flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; box-sizing: border-box; display: flex; flex-direction: column; padding: calc(env(safe-area-inset-top, 0px) + 24px) 24px 20px"
+            style="flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: none; box-sizing: border-box; display: flex; flex-direction: column; padding: calc(var(--oben) + 24px) 24px 20px"
           >
             <h1 style="margin: 0 0 6px; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.6px">
               {st.datum}
@@ -287,7 +287,7 @@ export function Ansicht({
       )}
       {v.einkauf && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 16px) 24px 6px; display: flex; align-items: baseline; justify-content: space-between">
+          <header style="flex: none; padding: calc(var(--oben) + 16px) 24px 6px; display: flex; align-items: baseline; justify-content: space-between">
             <h1 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.6px">
               Einkauf
             </h1>
@@ -494,7 +494,7 @@ export function Ansicht({
       )}
       {v.rez && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 16px) 24px 10px; display: flex; flex-direction: column; gap: 12px">
+          <header style="flex: none; padding: calc(var(--oben) + 16px) 24px 10px; display: flex; flex-direction: column; gap: 12px">
             <h1 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.6px">
               Essen
             </h1>
@@ -715,7 +715,7 @@ export function Ansicht({
       )}
       {v.woche && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 16px) 24px 10px; display: flex; flex-direction: column; gap: 12px">
+          <header style="flex: none; padding: calc(var(--oben) + 16px) 24px 10px; display: flex; flex-direction: column; gap: 12px">
             <h1 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.6px">
               Essen
             </h1>
@@ -810,7 +810,7 @@ export function Ansicht({
       )}
       {v.detail && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: flex; align-items: center; justify-content: space-between">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: flex; align-items: center; justify-content: space-between">
             <button
               type="button"
               onClick={de.back}
@@ -1026,7 +1026,7 @@ export function Ansicht({
       )}
       {v.rf && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: flex; flex-direction: column">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: flex; flex-direction: column">
             <button
               type="button"
               onClick={rf.close}
@@ -1218,7 +1218,7 @@ export function Ansicht({
       )}
       {v.fin && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 24px 0; display: flex; flex-direction: column">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 24px 0; display: flex; flex-direction: column">
             <div style="flex: none; height: 48px; box-sizing: border-box; padding: 2px; border-radius: 11px; background: var(--sg); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
               <button
                 type="button"
@@ -1931,7 +1931,7 @@ export function Ansicht({
       )}
       {v.cf && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: flex; flex-direction: column">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: flex; flex-direction: column">
             <button
               type="button"
               onClick={cf.close}
@@ -2109,7 +2109,7 @@ export function Ansicht({
       )}
       {v.kat && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: flex; align-items: center">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: flex; align-items: center">
             <button
               type="button"
               onClick={ka.back}
@@ -2207,7 +2207,7 @@ export function Ansicht({
       )}
       {v.ab && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: grid; grid-template-columns: 48px 1fr 48px; align-items: center">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: grid; grid-template-columns: 48px 1fr 48px; align-items: center">
             <button
               type="button"
               aria-label="Schließen"
@@ -2498,7 +2498,7 @@ export function Ansicht({
       )}
       {v.dat && (
         <>
-          <header style="flex: none; padding: calc(env(safe-area-inset-top, 0px) + 12px) 12px 0; display: flex">
+          <header style="flex: none; padding: calc(var(--oben) + 12px) 12px 0; display: flex">
             <button
               type="button"
               onClick={da.back}
